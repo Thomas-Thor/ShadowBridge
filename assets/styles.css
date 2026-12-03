@@ -781,6 +781,108 @@ p {
   height: 3px;
   background: var(--bronze);
 }
+.global-reach {
+  margin-top: 32px;
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid #b28c5e70;
+  border-top: 2px solid #cca36d;
+  border-radius: 4px;
+  background: linear-gradient(125deg, #252119, #171914 75%);
+  color: #f5efe2;
+}
+.global-reach h3 {
+  margin: 0;
+  color: #fff9ec;
+  font: 400 clamp(31px, 4vw, 40px) / 1.05 var(--serif);
+}
+.global-reach-description {
+  margin: 6px 0 17px;
+  color: #e1d7c5;
+  font-size: 13px;
+}
+.global-reach-metrics {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+.global-reach-metrics > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  grid-column: span 2;
+  gap: 5px;
+  padding: 12px 9px;
+  border-top: 1px solid #b28c5e70;
+  color: #f5efe2;
+}
+.global-reach-metrics > div:nth-child(-n + 2) {
+  grid-column: span 3;
+  padding: 13px 12px;
+  background: #dab27d0c;
+}
+.global-reach-metrics dt {
+  font-size: 12px;
+  line-height: 1.4;
+}
+.global-reach-metrics dd {
+  margin: 0;
+  color: #e8bf87;
+  font: 400 clamp(23px, 4vw, 33px) / 1 var(--serif);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.global-reach-metrics > div:nth-child(-n + 2) dd {
+  font-size: clamp(27px, 5.7vw, 45px);
+}
+.global-reach-breakdowns {
+  margin-top: 10px;
+}
+.global-reach-breakdowns details {
+  border-top: 1px solid #b28c5e70;
+}
+.global-reach-breakdowns summary {
+  padding: 10px 0;
+  color: #fff9ec;
+  cursor: pointer;
+  font-size: 13px;
+}
+.global-reach-breakdowns summary::marker {
+  color: #e8bf87;
+}
+.global-reach-breakdowns ul {
+  margin: 0 0 8px;
+  padding: 0 0 0 15px;
+  list-style: none;
+  font-size: 12px;
+}
+.global-reach-breakdowns li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid #b28c5e38;
+}
+.global-reach-breakdowns li span:last-child {
+  color: #e8bf87;
+  font-variant-numeric: tabular-nums;
+}
+.global-reach-note {
+  margin: 10px 0 0;
+  color: #d8cbb7;
+  font-size: 11px;
+  line-height: 1.6;
+}
+@media (max-width: 370px) {
+  .global-reach-metrics {
+    gap: 8px;
+  }
+  .global-reach-metrics > div {
+    padding-inline: 2px;
+  }
+  .global-reach-metrics > div:nth-child(-n + 2) {
+    padding-inline: 5px;
+  }
+}
 .network-copy > p.small-note {
   font-size: 10px;
   color: #a3aa9b;

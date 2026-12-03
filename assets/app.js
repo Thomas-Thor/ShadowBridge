@@ -1,6 +1,8 @@
 import { industries, publicContact, roleLabels } from "./content.en.js";
+import { loadGlobalReach } from "./global-reach.js";
 
 document.documentElement.classList.remove("no-js");
+void loadGlobalReach(document.querySelector(".global-reach"));
 
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-nav");
